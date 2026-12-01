@@ -3,45 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Matemática — Portfólio Diogo</title>
+  <title>Matemática — Portfólio Diogo Oliveira</title>
   <link rel="stylesheet" href="index.css" />
   <script src="script.js" defer></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header class="pokedex-header">
+  <header class="site-header">
     <div class="header-content">
-      <div class="logo-area">
-        <img id="theme-pokemon-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pokémon" />
-      </div>
-      <div class="type-buttons-wrapper">
-        <div class="type-buttons-scroll">
-          <button class="type-icon type-normal" onclick="changeTheme('normal')" title="Normal">NRM</button>
-          <button class="type-icon type-fire" onclick="changeTheme('fire')" title="Fire">FIR</button>
-          <button class="type-icon type-water" onclick="changeTheme('water')" title="Water">WAT</button>
-          <button class="type-icon type-grass" onclick="changeTheme('grass')" title="Grass">GRS</button>
-          <button class="type-icon type-electric" onclick="changeTheme('electric')" title="Electric">ELE</button>
-          <button class="type-icon type-ice" onclick="changeTheme('ice')" title="Ice">ICE</button>
-          <button class="type-icon type-fighting" onclick="changeTheme('fighting')" title="Fighting">FIG</button>
-          <button class="type-icon type-poison" onclick="changeTheme('poison')" title="Poison">POI</button>
-          <button class="type-icon type-ground" onclick="changeTheme('ground')" title="Ground">GRD</button>
-          <button class="type-icon type-flying" onclick="changeTheme('flying')" title="Flying">FLY</button>
-          <button class="type-icon type-psychic" onclick="changeTheme('psychic')" title="Psychic">PSY</button>
-          <button class="type-icon type-bug" onclick="changeTheme('bug')" title="Bug">BUG</button>
-          <button class="type-icon type-rock" onclick="changeTheme('rock')" title="Rock">ROK</button>
-          <button class="type-icon type-ghost" onclick="changeTheme('ghost')" title="Ghost">GHO</button>
-          <button class="type-icon type-dragon" onclick="changeTheme('dragon')" title="Dragon">DRG</button>
-          <button class="type-icon type-dark" onclick="changeTheme('dark')" title="Dark">DRK</button>
-          <button class="type-icon type-steel" onclick="changeTheme('steel')" title="Steel">STL</button>
-          <button class="type-icon type-fairy" onclick="changeTheme('fairy')" title="Fairy">FAI</button>
+      <a href="Index.html" class="brand-area">
+        <div class="brand-mark">DO</div>
+        <div class="brand-meta">
+          <span class="brand-title">Matemática</span>
+          <span class="brand-subtitle">Portfólio Acadêmico · 2026</span>
         </div>
-      </div>
-      <div class="header-titles">
-        <h1>Matemática</h1>
-        <div class="nav-links">
-          <a href="Index.html">← Início</a>
+      </a>
+      <div class="header-actions">
+        <div class="accent-switcher" aria-label="Cor de destaque">
+          <button class="accent-dot accent-cobalt active" data-accent="cobalt" onclick="changeTheme('cobalt')" title="Azul"></button>
+          <button class="accent-dot accent-indigo" data-accent="indigo" onclick="changeTheme('indigo')" title="Índigo"></button>
+          <button class="accent-dot accent-emerald" data-accent="emerald" onclick="changeTheme('emerald')" title="Esmeralda"></button>
+          <button class="accent-dot accent-amber" data-accent="amber" onclick="changeTheme('amber')" title="Âmbar"></button>
         </div>
+        <nav class="nav-links">
+          <a href="Index.html">&larr; Início</a>
+        </nav>
       </div>
     </div>
   </header>
@@ -49,15 +36,26 @@
   <main>
     <section class="page-section active">
 
+      <nav class="subject-quicknav" aria-label="Navegação entre matérias">
+        <a href="natureza.html">Natureza</a>
+        <a href="matematica.html" class="active">Matemática</a>
+        <a href="humanas.html">Humanas</a>
+        <a href="linguagens.html">Linguagens</a>
+        <a href="dev_sistemas.html">Dev. Sistemas</a>
+        <a href="banco_de_dados.html">Banco de Dados</a>
+        <a href="modelagem_sistemas.html">Modelagem</a>
+        <a href="iot.html">IoT</a>
+      </nav>
+
       <p class="page-breadcrumb">Ensino Médio</p>
-      <h1 class="section-title pixel-text text-center">Matemática</h1>
+      <h1 class="section-title heading-display text-center">Matemática</h1>
 
       <!-- SELETOR DE TRIMESTRES -->
       <div class="trimestre-selector-wrapper">
         <div class="trimestre-tabs">
           <button class="tri-tab-btn active" data-trimestre="1" onclick="switchTrimestreTab(1)">1° Trimestre</button>
           <button class="tri-tab-btn" data-trimestre="2" onclick="switchTrimestreTab(2)">2° Trimestre</button>
-          <button class="tri-tab-btn" data-trimestre="3" disabled title="Em breve">3° Trimestre</button>
+          <button class="tri-tab-btn" data-trimestre="3" onclick="switchTrimestreTab(3)">3° Trimestre</button>
         </div>
       </div>
 
@@ -65,16 +63,14 @@
       <div id="trimestre-1" class="trimestre-panel active">
         <div class="div-card-flex">
 
-          <!-- Atividade 1: Filme Quebrando a Banca (sem embed) -->
           <div class="card-atividade">
-            <div class="card-placeholder-inner">Embed não disponível</div>
+            <div class="card-placeholder-inner">Material sem incorporação disponível</div>
             <h3 class="atividade-title">Filme: Quebrando a Banca</h3>
-            <p class="atividade-habilidades">C5: H30 H31</p>
+            <p class="atividade-habilidades">C5: H30, H31</p>
           </div>
 
-          <!-- Atividade 2: AV1 - Jogo Quebrando a Banca (Genially) -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe title="Quebrando a banca" frameborder="0"
                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
                 src="https://view.genially.com/69d78772a66173e8e63f0fb2"
@@ -82,7 +78,7 @@
               </iframe>
             </div>
             <h3 class="atividade-title">AV1 — Jogo: Quebrando a Banca</h3>
-            <p class="atividade-habilidades">C5: H30 H31</p>
+            <p class="atividade-habilidades">C5: H30, H31</p>
           </div>
 
         </div>
@@ -92,15 +88,31 @@
       <div id="trimestre-2" class="trimestre-panel">
         <div class="div-card-flex">
 
-          <!-- Atividade 1: Canva 2° Trimestre -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHNfKelqFw/bvMjVu8RcJL2UoLpYNBR8w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
             </div>
-            <h3 class="atividade-title">Atividade — 2° Trimestre</h3>
-            <a href="https://canva.link/7ezwnaaz0vxnem1" target="_blank" class="canva-link-btn">🔗 Abrir no Canva</a>
+            <h3 class="atividade-title">Apresentação — 2° Trimestre</h3>
+            <a href="https://canva.link/7ezwnaaz0vxnem1" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CONTEÚDO: 3° TRIMESTRE -->
+      <div id="trimestre-3" class="trimestre-panel">
+        <div class="div-card-flex">
+
+          <div class="card-atividade">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
+              <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                src="https://www.canva.com/design/DAHb6ksCSwc/gp3DxRFH2Fba93SzJfwu8w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+              </iframe>
+            </div>
+            <h3 class="atividade-title">Apresentação — 3° Trimestre</h3>
+            <a href="https://www.canva.com/design/DAHb6ksCSwc/gp3DxRFH2Fba93SzJfwu8w/view" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
           </div>
 
         </div>

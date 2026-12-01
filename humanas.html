@@ -3,45 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Humanas — Portfólio Diogo</title>
+  <title>Ciências Humanas — Portfólio Diogo Oliveira</title>
   <link rel="stylesheet" href="index.css" />
   <script src="script.js" defer></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header class="pokedex-header">
+  <header class="site-header">
     <div class="header-content">
-      <div class="logo-area">
-        <img id="theme-pokemon-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pokémon" />
-      </div>
-      <div class="type-buttons-wrapper">
-        <div class="type-buttons-scroll">
-          <button class="type-icon type-normal" onclick="changeTheme('normal')" title="Normal">NRM</button>
-          <button class="type-icon type-fire" onclick="changeTheme('fire')" title="Fire">FIR</button>
-          <button class="type-icon type-water" onclick="changeTheme('water')" title="Water">WAT</button>
-          <button class="type-icon type-grass" onclick="changeTheme('grass')" title="Grass">GRS</button>
-          <button class="type-icon type-electric" onclick="changeTheme('electric')" title="Electric">ELE</button>
-          <button class="type-icon type-ice" onclick="changeTheme('ice')" title="Ice">ICE</button>
-          <button class="type-icon type-fighting" onclick="changeTheme('fighting')" title="Fighting">FIG</button>
-          <button class="type-icon type-poison" onclick="changeTheme('poison')" title="Poison">POI</button>
-          <button class="type-icon type-ground" onclick="changeTheme('ground')" title="Ground">GRD</button>
-          <button class="type-icon type-flying" onclick="changeTheme('flying')" title="Flying">FLY</button>
-          <button class="type-icon type-psychic" onclick="changeTheme('psychic')" title="Psychic">PSY</button>
-          <button class="type-icon type-bug" onclick="changeTheme('bug')" title="Bug">BUG</button>
-          <button class="type-icon type-rock" onclick="changeTheme('rock')" title="Rock">ROK</button>
-          <button class="type-icon type-ghost" onclick="changeTheme('ghost')" title="Ghost">GHO</button>
-          <button class="type-icon type-dragon" onclick="changeTheme('dragon')" title="Dragon">DRG</button>
-          <button class="type-icon type-dark" onclick="changeTheme('dark')" title="Dark">DRK</button>
-          <button class="type-icon type-steel" onclick="changeTheme('steel')" title="Steel">STL</button>
-          <button class="type-icon type-fairy" onclick="changeTheme('fairy')" title="Fairy">FAI</button>
+      <a href="Index.html" class="brand-area">
+        <div class="brand-mark">DO</div>
+        <div class="brand-meta">
+          <span class="brand-title">Ciências Humanas</span>
+          <span class="brand-subtitle">Portfólio Acadêmico · 2026</span>
         </div>
-      </div>
-      <div class="header-titles">
-        <h1>Humanas</h1>
-        <div class="nav-links">
-          <a href="Index.html">← Início</a>
+      </a>
+      <div class="header-actions">
+        <div class="accent-switcher" aria-label="Cor de destaque">
+          <button class="accent-dot accent-cobalt active" data-accent="cobalt" onclick="changeTheme('cobalt')" title="Azul"></button>
+          <button class="accent-dot accent-indigo" data-accent="indigo" onclick="changeTheme('indigo')" title="Índigo"></button>
+          <button class="accent-dot accent-emerald" data-accent="emerald" onclick="changeTheme('emerald')" title="Esmeralda"></button>
+          <button class="accent-dot accent-amber" data-accent="amber" onclick="changeTheme('amber')" title="Âmbar"></button>
         </div>
+        <nav class="nav-links">
+          <a href="Index.html">&larr; Início</a>
+        </nav>
       </div>
     </div>
   </header>
@@ -49,26 +36,35 @@
   <main>
     <section class="page-section active">
 
+      <nav class="subject-quicknav" aria-label="Navegação entre matérias">
+        <a href="natureza.html">Natureza</a>
+        <a href="matematica.html">Matemática</a>
+        <a href="humanas.html" class="active">Humanas</a>
+        <a href="linguagens.html">Linguagens</a>
+        <a href="dev_sistemas.html">Dev. Sistemas</a>
+        <a href="banco_de_dados.html">Banco de Dados</a>
+        <a href="modelagem_sistemas.html">Modelagem</a>
+        <a href="iot.html">IoT</a>
+      </nav>
+
       <p class="page-breadcrumb">Ensino Médio</p>
-      <h1 class="section-title pixel-text text-center">Ciências Humanas</h1>
+      <h1 class="section-title heading-display text-center">Ciências Humanas</h1>
 
       <!-- SELETOR DE TRIMESTRES -->
       <div class="trimestre-selector-wrapper">
         <div class="trimestre-tabs">
           <button class="tri-tab-btn active" data-trimestre="1" onclick="switchTrimestreTab(1)">1° Trimestre</button>
           <button class="tri-tab-btn" data-trimestre="2" onclick="switchTrimestreTab(2)">2° Trimestre</button>
-          <button class="tri-tab-btn" data-trimestre="3" disabled title="Em breve">3° Trimestre</button>
+          <button class="tri-tab-btn" data-trimestre="3" onclick="switchTrimestreTab(3)">3° Trimestre</button>
         </div>
       </div>
 
       <!-- CONTEÚDO: 1° TRIMESTRE -->
       <div id="trimestre-1" class="trimestre-panel active">
-        <!-- ATIVIDADES 1° TRI -->
         <div class="div-card-flex">
 
-          <!-- Atividade 1: China -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHET1Otb-g/S5PzfRVeLGZhXEax3CDQCg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
@@ -76,9 +72,8 @@
             <h3 class="atividade-title">China</h3>
           </div>
 
-          <!-- Atividade 2: Jornal -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 125%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 125%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHHor993mM/H74woum_K4KvzmNvEKm1pg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
@@ -86,9 +81,8 @@
             <h3 class="atividade-title">Jornal</h3>
           </div>
 
-          <!-- Atividade 3: Turquia -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHBHKt0yrU/Rjxf-1J1WYJXRf50hJtH-A/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
@@ -98,66 +92,100 @@
 
         </div>
 
-        <!-- CARD LARGO: Habilidades consolidadas 1° Tri -->
         <div class="card-largo">
-          <strong>Habilidades Trabalhadas Durante o 1° Trimestre:</strong>
-          C2: H8 H10 H12 &nbsp;|&nbsp; C3: H15 H16 H20 &nbsp;|&nbsp; C4: H21 H22 H23 &nbsp;|&nbsp; C6: H36 H39 H40
+          <strong>Habilidades trabalhadas no 1° Trimestre:</strong>
+          C2: H8, H10, H12 &nbsp;|&nbsp; C3: H15, H16, H20 &nbsp;|&nbsp; C4: H21, H22, H23 &nbsp;|&nbsp; C6: H36, H39, H40
         </div>
       </div>
 
       <!-- CONTEÚDO: 2° TRIMESTRE -->
       <div id="trimestre-2" class="trimestre-panel">
-        <!-- ATIVIDADES 2° TRI -->
         <div class="div-card-flex">
 
-          <!-- Atividade 1: Pearl Harbor -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHOUvVKzLA/uNvjsQTp-GMo1u2P2pzr2w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
             </div>
             <h3 class="atividade-title">Pearl Harbor</h3>
             <div class="card-authors">
-              <span>👥 Autores: <strong>Diogo e Guilherme Bruno</strong></span>
+              <span>Autores: <strong>Diogo e Guilherme Bruno</strong></span>
             </div>
-            <a href="https://canva.link/7m0myu7bxt01ouo" target="_blank" class="canva-link-btn">🔗 Abrir no Canva</a>
+            <a href="https://canva.link/7m0myu7bxt01ouo" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
           </div>
 
-          <!-- Atividade 2: Totalitarismo & Homem de Ferro -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHKS1PVNmo/-R9qF2IezgZISKOSWvZiqQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
             </div>
             <h3 class="atividade-title">Totalitarismo &amp; Homem de Ferro</h3>
             <div class="card-authors">
-              <span>👥 Autores: <strong>Cleyton, Diogo e Guilherme Weiss</strong></span>
+              <span>Autores: <strong>Cleyton, Diogo e Guilherme Weiss</strong></span>
             </div>
-            <a href="https://canva.link/kdos972uingk410" target="_blank" class="canva-link-btn">🔗 Abrir no Canva</a>
+            <a href="https://canva.link/kdos972uingk410" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
           </div>
 
-          <!-- Atividade 3: Desumanização dos Idosos no Brasil -->
           <div class="card-atividade">
-            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-bottom: 14px; overflow: hidden; border-radius: 10px; will-change: transform;">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
               <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
                 src="https://www.canva.com/design/DAHNA4-uoAs/c3skq0dEYOxcivbS_34ClQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
               </iframe>
             </div>
             <h3 class="atividade-title">Desumanização dos Idosos</h3>
             <div class="card-authors">
-              <span>👥 Autores: <strong>Henrique, Nobre e Diogo</strong></span>
+              <span>Autores: <strong>Henrique, Nobre e Diogo</strong></span>
             </div>
-            <a href="https://canva.link/hnnyxnyy2jm7gt9" target="_blank" class="canva-link-btn">🔗 Abrir no Canva</a>
+            <a href="https://canva.link/hnnyxnyy2jm7gt9" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
           </div>
 
         </div>
 
-        <!-- CARD LARGO: Habilidades consolidadas 2° Tri -->
         <div class="card-largo">
-          <strong>Temas e Habilidades Trabalhadas Durante o 2° Trimestre:</strong>
+          <strong>Temas trabalhados no 2° Trimestre:</strong>
           História (Segunda Guerra Mundial, Guerra do Pacífico e Regimes Totalitários) &nbsp;|&nbsp; Sociologia e Filosofia (Etarismo, Desumanização e Direitos Humanos com Primo Levi)
+        </div>
+      </div>
+
+      <!-- CONTEÚDO: 3° TRIMESTRE -->
+      <div id="trimestre-3" class="trimestre-panel">
+        <div class="div-card-flex">
+
+          <div class="card-atividade">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
+              <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                src="https://www.canva.com/design/DAHatGggl5w/O1jUMwqyC7Tl3gOXB4mIWw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+              </iframe>
+            </div>
+            <h3 class="atividade-title">Apresentação 1 — 3° Trimestre</h3>
+            <a href="https://canva.link/ebiei7fwtuj7xht" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
+          </div>
+
+          <div class="card-atividade">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
+              <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                src="https://www.canva.com/design/DAHSLHrjXWM/TxS1UWbSo62QGIkgwUQGmQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+              </iframe>
+            </div>
+            <h3 class="atividade-title">Apresentação 2 — 3° Trimestre</h3>
+            <a href="https://canva.link/emrtu54tjj557a2" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
+          </div>
+
+          <div class="card-atividade">
+            <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; box-shadow: 0 2px 8px 0 rgba(0,0,0,0.25); margin-bottom: 10px; overflow: hidden; border-radius: 10px;">
+              <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                src="https://www.canva.com/design/DAHOUvVKzLA/uNvjsQTp-GMo1u2P2pzr2w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+              </iframe>
+            </div>
+            <h3 class="atividade-title">Pearl Harbor</h3>
+            <div class="card-authors">
+              <span>Autores: <strong>Diogo e Guilherme Bruno</strong></span>
+            </div>
+            <a href="https://canva.link/7m0myu7bxt01ouo" target="_blank" rel="noopener noreferrer" class="canva-link-btn">Abrir no Canva &nearr;</a>
+          </div>
+
         </div>
       </div>
 

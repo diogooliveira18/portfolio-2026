@@ -3,45 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IoT — Portfólio Diogo</title>
+  <title>IoT — Portfólio Diogo Oliveira</title>
   <link rel="stylesheet" href="index.css" />
   <script src="script.js" defer></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header class="pokedex-header">
+  <header class="site-header">
     <div class="header-content">
-      <div class="logo-area">
-        <img id="theme-pokemon-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pokémon" />
-      </div>
-      <div class="type-buttons-wrapper">
-        <div class="type-buttons-scroll">
-          <button class="type-icon type-normal" onclick="changeTheme('normal')" title="Normal">NRM</button>
-          <button class="type-icon type-fire" onclick="changeTheme('fire')" title="Fire">FIR</button>
-          <button class="type-icon type-water" onclick="changeTheme('water')" title="Water">WAT</button>
-          <button class="type-icon type-grass" onclick="changeTheme('grass')" title="Grass">GRS</button>
-          <button class="type-icon type-electric" onclick="changeTheme('electric')" title="Electric">ELE</button>
-          <button class="type-icon type-ice" onclick="changeTheme('ice')" title="Ice">ICE</button>
-          <button class="type-icon type-fighting" onclick="changeTheme('fighting')" title="Fighting">FIG</button>
-          <button class="type-icon type-poison" onclick="changeTheme('poison')" title="Poison">POI</button>
-          <button class="type-icon type-ground" onclick="changeTheme('ground')" title="Ground">GRD</button>
-          <button class="type-icon type-flying" onclick="changeTheme('flying')" title="Flying">FLY</button>
-          <button class="type-icon type-psychic" onclick="changeTheme('psychic')" title="Psychic">PSY</button>
-          <button class="type-icon type-bug" onclick="changeTheme('bug')" title="Bug">BUG</button>
-          <button class="type-icon type-rock" onclick="changeTheme('rock')" title="Rock">ROK</button>
-          <button class="type-icon type-ghost" onclick="changeTheme('ghost')" title="Ghost">GHO</button>
-          <button class="type-icon type-dragon" onclick="changeTheme('dragon')" title="Dragon">DRG</button>
-          <button class="type-icon type-dark" onclick="changeTheme('dark')" title="Dark">DRK</button>
-          <button class="type-icon type-steel" onclick="changeTheme('steel')" title="Steel">STL</button>
-          <button class="type-icon type-fairy" onclick="changeTheme('fairy')" title="Fairy">FAI</button>
+      <a href="Index.html" class="brand-area">
+        <div class="brand-mark">DO</div>
+        <div class="brand-meta">
+          <span class="brand-title">Internet das Coisas</span>
+          <span class="brand-subtitle">Portfólio Acadêmico · 2026</span>
         </div>
-      </div>
-      <div class="header-titles">
-        <h1>IoT</h1>
-        <div class="nav-links">
-          <a href="Index.html">← Início</a>
+      </a>
+      <div class="header-actions">
+        <div class="accent-switcher" aria-label="Cor de destaque">
+          <button class="accent-dot accent-cobalt active" data-accent="cobalt" onclick="changeTheme('cobalt')" title="Azul"></button>
+          <button class="accent-dot accent-indigo" data-accent="indigo" onclick="changeTheme('indigo')" title="Índigo"></button>
+          <button class="accent-dot accent-emerald" data-accent="emerald" onclick="changeTheme('emerald')" title="Esmeralda"></button>
+          <button class="accent-dot accent-amber" data-accent="amber" onclick="changeTheme('amber')" title="Âmbar"></button>
         </div>
+        <nav class="nav-links">
+          <a href="Index.html">&larr; Início</a>
+        </nav>
       </div>
     </div>
   </header>
@@ -49,16 +36,26 @@
   <main>
     <section class="page-section active">
 
-      <p class="page-breadcrumb">Técnico</p>
-      <h1 class="section-title pixel-text text-center">Internet das Coisas</h1>
+      <nav class="subject-quicknav" aria-label="Navegação entre matérias">
+        <a href="natureza.html">Natureza</a>
+        <a href="matematica.html">Matemática</a>
+        <a href="humanas.html">Humanas</a>
+        <a href="linguagens.html">Linguagens</a>
+        <a href="dev_sistemas.html">Dev. Sistemas</a>
+        <a href="banco_de_dados.html">Banco de Dados</a>
+        <a href="modelagem_sistemas.html">Modelagem</a>
+        <a href="iot.html" class="active">IoT</a>
+      </nav>
+
+      <p class="page-breadcrumb">Técnico &middot; 1° Trimestre</p>
+      <h1 class="section-title heading-display text-center">Internet das Coisas (IoT)</h1>
 
       <div class="div-card-flex">
 
-        <!-- Placeholder -->
         <div class="card-atividade">
-          <div class="card-placeholder-inner">Atividades em breve</div>
-          <h3 class="atividade-title">Atividade 1</h3>
-          <p class="atividade-habilidades">IoT</p>
+          <div class="card-placeholder-inner">Conteúdo em atualização</div>
+          <h3 class="atividade-title">Projetos de IoT</h3>
+          <p class="atividade-habilidades">Sistemas Embarcados e Conectividade</p>
         </div>
 
       </div>

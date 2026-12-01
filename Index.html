@@ -3,46 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfólio 2026 - Diogo (Pokémon Edition)</title>
+  <title>Portfólio 2026 — Diogo Oliveira</title>
   <link rel="stylesheet" href="index.css" />
   <script src="script.js" defer></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <!-- HEADER POKÉDEX -->
-  <header class="pokedex-header">
+  <header class="site-header">
     <div class="header-content">
-      <div class="logo-area">
-        <img id="theme-pokemon-sprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pokémon" />
-      </div>
-      <div class="type-buttons-wrapper">
-        <div class="type-buttons-scroll">
-          <button class="type-icon type-normal" onclick="changeTheme('normal')" title="Normal">NRM</button>
-          <button class="type-icon type-fire" onclick="changeTheme('fire')" title="Fire">FIR</button>
-          <button class="type-icon type-water" onclick="changeTheme('water')" title="Water">WAT</button>
-          <button class="type-icon type-grass" onclick="changeTheme('grass')" title="Grass">GRS</button>
-          <button class="type-icon type-electric" onclick="changeTheme('electric')" title="Electric">ELE</button>
-          <button class="type-icon type-ice" onclick="changeTheme('ice')" title="Ice">ICE</button>
-          <button class="type-icon type-fighting" onclick="changeTheme('fighting')" title="Fighting">FIG</button>
-          <button class="type-icon type-poison" onclick="changeTheme('poison')" title="Poison">POI</button>
-          <button class="type-icon type-ground" onclick="changeTheme('ground')" title="Ground">GRD</button>
-          <button class="type-icon type-flying" onclick="changeTheme('flying')" title="Flying">FLY</button>
-          <button class="type-icon type-psychic" onclick="changeTheme('psychic')" title="Psychic">PSY</button>
-          <button class="type-icon type-bug" onclick="changeTheme('bug')" title="Bug">BUG</button>
-          <button class="type-icon type-rock" onclick="changeTheme('rock')" title="Rock">ROK</button>
-          <button class="type-icon type-ghost" onclick="changeTheme('ghost')" title="Ghost">GHO</button>
-          <button class="type-icon type-dragon" onclick="changeTheme('dragon')" title="Dragon">DRG</button>
-          <button class="type-icon type-dark" onclick="changeTheme('dark')" title="Dark">DRK</button>
-          <button class="type-icon type-steel" onclick="changeTheme('steel')" title="Steel">STL</button>
-          <button class="type-icon type-fairy" onclick="changeTheme('fairy')" title="Fairy">FAI</button>
+      <a href="#" class="brand-area" onclick="showSection('inicio'); return false;">
+        <div class="brand-mark">DO</div>
+        <div class="brand-meta">
+          <span class="brand-title">Diogo Oliveira</span>
+          <span class="brand-subtitle">Portfólio Acadêmico · 2026</span>
         </div>
-      </div>
-      <div class="header-titles">
-        <h1>Portfólio 2026</h1>
-        <div class="nav-links">
-          <a href="#" onclick="showSection('inicio')">Início</a>
-          <a href="#" onclick="showSection('trimestres')">Trimestres</a>
+      </a>
+      <div class="header-actions">
+        <div class="accent-switcher" aria-label="Cor de destaque">
+          <button class="accent-dot accent-cobalt active" data-accent="cobalt" onclick="changeTheme('cobalt')" title="Azul"></button>
+          <button class="accent-dot accent-indigo" data-accent="indigo" onclick="changeTheme('indigo')" title="Índigo"></button>
+          <button class="accent-dot accent-emerald" data-accent="emerald" onclick="changeTheme('emerald')" title="Esmeralda"></button>
+          <button class="accent-dot accent-amber" data-accent="amber" onclick="changeTheme('amber')" title="Âmbar"></button>
         </div>
+        <nav class="nav-links">
+          <a href="#" onclick="showSection('inicio'); return false;">Início</a>
+          <a href="#" onclick="showSection('trimestres'); return false;">Trimestres</a>
+          <a href="#" onclick="showSection('ensino-medio'); return false;">Ensino Médio</a>
+          <a href="#" onclick="showSection('tecnico'); return false;">Técnico</a>
+        </nav>
       </div>
     </div>
   </header>
@@ -50,142 +38,215 @@
   <main>
     <!-- SEÇÃO INÍCIO (SOBRE MIM) -->
     <section id="inicio" class="page-section active">
-      <div class="about-container dex-card">
+      <div class="about-container surface-card">
         <div class="about-image">
-          <!-- IMPORTANTE: Substitua o link do src abaixo pelo nome do arquivo da sua foto (exemplo: src="minha-foto.jpg") -->
-          <img src="0756E616-17AE-4CB3-9F60-20E68033FB1D.jpg" alt="Foto do Diogo" />
+          <img src="0756E616-17AE-4CB3-9F60-20E68033FB1D.jpg" alt="Foto de Diogo Oliveira" />
         </div>
         <div class="about-text">
-          <h1 class="pixel-text">Treinador Diogo</h1>
+          <span class="about-eyebrow">Ensino Médio e Técnico · 2026</span>
+          <h1 class="heading-display">Diogo Oliveira</h1>
           <p>
-            Olá, Sou Diogo, Nasci em Porto Alegre dia 18/08/2008, mas vim para Florianópolis com meus pais quando tinha apenas 4 anos. Sempre fui muito apaixonado pelo esporte e envolvido, gosto de jogar (futebol, vôlei, futevôlei, beach tênis e algumas lutas como taekwondo e jiu-jitsu). Com isso eu aprendi a sempre competir.
+            Sou Diogo Oliveira, nasci em Porto Alegre em 18/08/2008 e moro em Florianópolis desde os 4 anos. Estudante do Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas, busco unir organização, raciocínio lógico e criatividade no desenvolvimento de projetos acadêmicos e digitais.
           </p>
-          <button class="pkmn-btn mt-20" onclick="showSection('trimestres')">Ver Trimestres</button>
+          <p>
+            Fora da sala de aula, o esporte sempre teve papel central na minha rotina — pratico futebol, vôlei, futevôlei, beach tênis e artes marciais como taekwondo e jiu-jitsu. Essas modalidades fortaleceram minha disciplina, foco em metas, espírito competitivo e trabalho em equipe.
+          </p>
+          <div class="about-actions">
+            <button class="btn-primary" onclick="showSection('trimestres')">Explorar Trimestres</button>
+            <a href="dev_sistemas.html?tri=3" class="btn-secondary">Últimos Projetos (3° Tri) &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACESSO RÁPIDO NA HOME -->
+      <div class="quick-access-block">
+        <div class="quick-access-header">
+          <h2 class="heading-display">Acesso Rápido</h2>
+          <span>Navegue diretamente por trimestre ou disciplina</span>
+        </div>
+
+        <div class="quick-tri-bar">
+          <div class="quick-tri-card" onclick="selectTrimestre(1)">
+            <div>
+              <strong>1° Trimestre</strong>
+              <small>Projetos iniciais</small>
+            </div>
+            <span class="quick-tri-arrow">&rarr;</span>
+          </div>
+          <div class="quick-tri-card" onclick="selectTrimestre(2)">
+            <div>
+              <strong>2° Trimestre</strong>
+              <small>Apresentações e FullStack</small>
+            </div>
+            <span class="quick-tri-arrow">&rarr;</span>
+          </div>
+          <div class="quick-tri-card" onclick="selectTrimestre(3)">
+            <div>
+              <strong>3° Trimestre</strong>
+              <small>Dossiê, Canva e Hackathon</small>
+            </div>
+            <span class="quick-tri-arrow">&rarr;</span>
+          </div>
+        </div>
+
+        <div class="quick-subjects-grid">
+          <div class="quick-group">
+            <div class="quick-group-title">Ensino Médio</div>
+            <div class="quick-links-list">
+              <a href="natureza.html" class="quick-link-item"><span>Natureza</span><span>&rarr;</span></a>
+              <a href="matematica.html" class="quick-link-item"><span>Matemática</span><span>&rarr;</span></a>
+              <a href="humanas.html" class="quick-link-item"><span>Humanas</span><span>&rarr;</span></a>
+              <a href="linguagens.html" class="quick-link-item"><span>Linguagens</span><span>&rarr;</span></a>
+            </div>
+          </div>
+
+          <div class="quick-group">
+            <div class="quick-group-title">Ensino Técnico</div>
+            <div class="quick-links-list">
+              <a href="dev_sistemas.html" class="quick-link-item"><span>Dev. Sistemas</span><span>&rarr;</span></a>
+              <a href="banco_de_dados.html" class="quick-link-item"><span>Banco de Dados</span><span>&rarr;</span></a>
+              <a href="modelagem_sistemas.html" class="quick-link-item"><span>Modelagem</span><span>&rarr;</span></a>
+              <a href="iot.html" class="quick-link-item"><span>IoT</span><span>&rarr;</span></a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- SEÇÃO TRIMESTRES -->
     <section id="trimestres" class="page-section">
-      <h1 class="section-title pixel-text text-center">Trimestres</h1>
+      <p class="page-breadcrumb">Organização Anual</p>
+      <h1 class="section-title heading-display text-center">Trimestres</h1>
       <div class="trimestres-list">
-        <div class="dex-card" onclick="selectTrimestre(1)">
-          <h2>1° Trimestre</h2>
-          <button class="pkmn-btn">Acessar Rota</button>
+        <div class="surface-card" onclick="selectTrimestre(1)">
+          <div class="trimestre-card-info">
+            <h2>1° Trimestre</h2>
+            <p>Projetos e atividades iniciais do Ensino Médio e Técnico</p>
+          </div>
+          <button class="btn-primary">Acessar</button>
         </div>
-        <div class="dex-card" onclick="selectTrimestre(2)">
-          <h2>2° Trimestre</h2>
-          <button class="pkmn-btn">Acessar Rota</button>
+        <div class="surface-card" onclick="selectTrimestre(2)">
+          <div class="trimestre-card-info">
+            <h2>2° Trimestre</h2>
+            <p>Apresentações, redação, eletroquímica e desenvolvimento FullStack</p>
+          </div>
+          <button class="btn-primary">Acessar</button>
         </div>
-        <div class="dex-card" onclick="selectTrimestre(3)">
-          <h2>3° Trimestre</h2>
-          <button class="pkmn-btn" style="opacity: 0.6;">Em Breve</button>
+        <div class="surface-card" onclick="selectTrimestre(3)">
+          <div class="trimestre-card-info">
+            <h2>3° Trimestre</h2>
+            <p>Projetos finais, dossiê literário, apresentações e Hackathon PULSO</p>
+          </div>
+          <button class="btn-primary">Acessar</button>
         </div>
       </div>
     </section>
 
     <!-- SEÇÃO MODALIDADES -->
     <section id="modalidades" class="page-section">
-      <h1 class="section-title pixel-text text-center">Escolha a Modalidade</h1>
+      <h1 class="section-title heading-display text-center">Áreas de Formação</h1>
       <div style="text-align: center;">
         <div class="current-trimestre-badge">
           <span class="pulse-dot"></span>
-          Rota: <span class="current-trimestre-text">1° Trimestre</span>
+          Período: <span class="current-trimestre-text">1° Trimestre</span>
         </div>
       </div>
       <div class="grid-2">
-        <div class="dex-card area-card" onclick="showSection('ensino-medio')">
+        <div class="surface-card area-card" onclick="showSection('ensino-medio')">
           <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=80" alt="Ensino Médio" />
-          <h3 class="pixel-text mt-10">Ensino Médio</h3>
+          <h3 class="heading-display">Ensino Médio</h3>
+          <p>Natureza, Matemática, Humanas e Linguagens</p>
         </div>
-        <div class="dex-card area-card" onclick="showSection('tecnico')">
-          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Técnico" />
-          <h3 class="pixel-text mt-10">Técnico</h3>
+        <div class="surface-card area-card" onclick="showSection('tecnico')">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Ensino Técnico" />
+          <h3 class="heading-display">Técnico</h3>
+          <p>Desenvolvimento de Sistemas, IoT, Banco de Dados e Modelagem</p>
         </div>
+      </div>
+      <div class="section-back-row">
+        <button class="btn-secondary" onclick="showSection('trimestres')">&larr; Voltar aos Trimestres</button>
       </div>
     </section>
 
     <!-- SEÇÃO ENSINO MÉDIO (MATÉRIAS) -->
     <section id="ensino-medio" class="page-section">
-      <h1 class="section-title pixel-text text-center">Suas Matérias</h1>
+      <h1 class="section-title heading-display text-center">Áreas do Conhecimento</h1>
       <div style="text-align: center;">
         <div class="current-trimestre-badge">
           <span class="pulse-dot"></span>
-          Rota: <span class="current-trimestre-text">1° Trimestre</span>
+          Período: <span class="current-trimestre-text">1° Trimestre</span>
         </div>
       </div>
       <div class="grid-4">
-        <!-- Naturezas (Grass) -->
-        <div class="dex-card materia-card" onclick="location.href='natureza.html'">
+        <div class="surface-card materia-card" onclick="location.href='natureza.html'">
           <div class="img-wrapper">
-            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=300&q=80" alt="Naturezas" />
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=300&q=80" alt="Ciências da Natureza" />
           </div>
-          <div class="mt-10"><span class="type-tag grass">Naturezas</span></div>
-          <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+          <div><span class="subject-badge badge-natureza">Natureza</span></div>
+          <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
         </div>
-        <!-- Matemática (Electric) -->
-        <div class="dex-card materia-card" onclick="location.href='matematica.html'">
+        <div class="surface-card materia-card" onclick="location.href='matematica.html'">
           <div class="img-wrapper">
             <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=300&q=80" alt="Matemática" />
           </div>
-          <div class="mt-10"><span class="type-tag electric">Matemática</span></div>
-          <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+          <div><span class="subject-badge badge-matematica">Matemática</span></div>
+          <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
         </div>
-        <!-- Humanas (Fire) -->
-        <div class="dex-card materia-card" onclick="location.href='humanas.html'">
+        <div class="surface-card materia-card" onclick="location.href='humanas.html'">
           <div class="img-wrapper">
-            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=300&q=80" alt="Humanas" />
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=300&q=80" alt="Ciências Humanas" />
           </div>
-          <div class="mt-10"><span class="type-tag fire">Humanas</span></div>
-          <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+          <div><span class="subject-badge badge-humanas">Humanas</span></div>
+          <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
         </div>
-        <!-- Linguagens (Water) -->
-        <div class="dex-card materia-card" onclick="location.href='linguagens.html'">
+        <div class="surface-card materia-card" onclick="location.href='linguagens.html'">
           <div class="img-wrapper">
             <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=300&q=80" alt="Linguagens" />
           </div>
-          <div class="mt-10"><span class="type-tag water">Linguagens</span></div>
-          <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+          <div><span class="subject-badge badge-linguagens">Linguagens</span></div>
+          <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
         </div>
+      </div>
+      <div class="section-back-row">
+        <button class="btn-secondary" onclick="showSection('modalidades')">&larr; Voltar às Áreas</button>
       </div>
     </section>
 
-    <!-- SEÇÃO TÉCNICO (MATÉRIAS) -->
+    <!-- SEÇÃO TÉCNICO (UNIDADES CURRICULARES) -->
     <section id="tecnico" class="page-section">
-      <h1 class="section-title pixel-text text-center">Suas Matérias (Técnico)</h1>
+      <h1 class="section-title heading-display text-center">Unidades Curriculares (Técnico)</h1>
 
-      <!-- Abas de Trimestre -->
-      <div class="tri-tabs" style="display: flex; justify-content: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;">
-        <button class="pkmn-btn tri-tab-btn" data-trimestre="1" onclick="switchTrimestreTab(1)" style="font-size: 10px; padding: 8px 20px;">1° Trimestre</button>
-        <button class="pkmn-btn tri-tab-btn" data-trimestre="2" onclick="switchTrimestreTab(2)" style="font-size: 10px; padding: 8px 20px;">2° Trimestre</button>
+      <div class="trimestre-selector-wrapper">
+        <div class="trimestre-tabs">
+          <button class="tri-tab-btn" data-trimestre="1" onclick="switchTrimestreTab(1)">1° Trimestre</button>
+          <button class="tri-tab-btn" data-trimestre="2" onclick="switchTrimestreTab(2)">2° Trimestre</button>
+          <button class="tri-tab-btn" data-trimestre="3" onclick="switchTrimestreTab(3)">3° Trimestre</button>
+        </div>
       </div>
 
       <!-- Painel 1° Trimestre -->
       <div id="trimestre-1" class="trimestre-panel">
         <div class="grid-4">
-          <!-- IOT -->
-          <div class="dex-card materia-card" onclick="location.href='iot.html'">
+          <div class="surface-card materia-card" onclick="location.href='iot.html'">
             <div class="img-wrapper">
-              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=300&q=80" alt="IOT" />
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=300&q=80" alt="Internet das Coisas" />
             </div>
-            <div class="mt-10"><span class="type-tag steel">IOT</span></div>
-            <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+            <div><span class="subject-badge badge-iot">IoT</span></div>
+            <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
           </div>
-          <!-- Banco de Dados -->
-          <div class="dex-card materia-card" onclick="location.href='banco_de_dados.html'">
+          <div class="surface-card materia-card" onclick="location.href='banco_de_dados.html'">
             <div class="img-wrapper">
               <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=300&q=80" alt="Banco de Dados" />
             </div>
-            <div class="mt-10"><span class="type-tag ground">Banco de Dados</span></div>
-            <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+            <div><span class="subject-badge badge-bd">Banco de Dados</span></div>
+            <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
           </div>
-          <!-- Modelagem de Sistemas -->
-          <div class="dex-card materia-card" onclick="location.href='modelagem_sistemas.html'">
+          <div class="surface-card materia-card" onclick="location.href='modelagem_sistemas.html'">
             <div class="img-wrapper">
-              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=300&q=80" alt="Modelagem" />
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=300&q=80" alt="Modelagem de Sistemas" />
             </div>
-            <div class="mt-10"><span class="type-tag psychic">Modelagem</span></div>
-            <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+            <div><span class="subject-badge badge-modelagem">Modelagem</span></div>
+            <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
           </div>
         </div>
       </div>
@@ -193,15 +254,30 @@
       <!-- Painel 2° Trimestre -->
       <div id="trimestre-2" class="trimestre-panel">
         <div class="grid-4">
-          <!-- Desenvolvimento de Sistema e Programação de Aplicativos -->
-          <div class="dex-card materia-card" onclick="location.href='dev_sistemas.html'">
+          <div class="surface-card materia-card" onclick="location.href='dev_sistemas.html?tri=2'">
             <div class="img-wrapper">
-              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=300&q=80" alt="Dev Sistemas" />
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=300&q=80" alt="Desenvolvimento de Sistemas" />
             </div>
-            <div class="mt-10"><span class="type-tag dragon">Dev. Sistemas</span></div>
-            <button class="pkmn-btn mt-10" style="font-size: 10px; padding: 8px 15px;">Ver Projetos</button>
+            <div><span class="subject-badge badge-dev">Dev. Sistemas</span></div>
+            <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
           </div>
         </div>
+      </div>
+
+      <!-- Painel 3° Trimestre -->
+      <div id="trimestre-3" class="trimestre-panel">
+        <div class="grid-4">
+          <div class="surface-card materia-card" onclick="location.href='dev_sistemas.html?tri=3'">
+            <div class="img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=300&q=80" alt="Hackathon PULSO — Área Técnica" />
+            </div>
+            <div><span class="subject-badge badge-dev">Dev. Sistemas</span></div>
+            <button class="btn-primary mt-10" style="font-size: 13px; padding: 9px 16px;">Ver Atividades</button>
+          </div>
+        </div>
+      </div>
+      <div class="section-back-row">
+        <button class="btn-secondary" onclick="showSection('modalidades')">&larr; Voltar às Áreas</button>
       </div>
     </section>
   </main>
